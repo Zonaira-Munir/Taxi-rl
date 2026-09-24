@@ -4,6 +4,8 @@ environment:
 
 training:
   episodes: 10000
+  log_interval: 100
+  rolling_window: 100
 
 agent:
   learning_rate: 0.1
@@ -16,3 +18,8 @@ exploration:
 
 reproducibility:
   seed: 42
+
+artifacts:
+  model_dir: artifacts/models
+  metrics_dir: artifacts/metrics
+  plots_dir: artifacts/plots
