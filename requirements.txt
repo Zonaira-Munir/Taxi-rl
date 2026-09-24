@@ -1,0 +1,6 @@
+gymnasium[toy-text]
+numpy
+pandas
+pyyaml
+pytest
+ruff
