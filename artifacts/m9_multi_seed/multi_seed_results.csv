@@ -1,0 +1,6 @@
+evaluation_episodes,evaluation_seed,independent_evaluation_seed,seed,training_episodes,training_success_rate,q_learning_success_rate,q_learning_average_reward,q_learning_average_steps,random_success_rate,random_average_reward,random_average_steps,independent_q_learning_success_rate,independent_q_learning_average_reward,independent_q_learning_average_steps,independent_random_success_rate,independent_random_average_reward,independent_random_average_steps
+1000,10000,20000,42,10000,0.979,1.0,7.911,13.089,0.048,-768.138,196.323,1.0,7.742,13.258,0.05,-770.462,196.268
+1000,10000,20000,43,10000,0.9772,1.0,7.911,13.089,0.048,-768.138,196.323,1.0,7.742,13.258,0.05,-770.462,196.268
+1000,10000,20000,44,10000,0.9792,1.0,7.911,13.089,0.048,-768.138,196.323,1.0,7.742,13.258,0.05,-770.462,196.268
+1000,10000,20000,45,10000,0.9782,1.0,7.911,13.089,0.048,-768.138,196.323,1.0,7.742,13.258,0.05,-770.462,196.268
+1000,10000,20000,46,10000,0.9779,1.0,7.911,13.089,0.048,-768.138,196.323,1.0,7.742,13.258,0.05,-770.462,196.268

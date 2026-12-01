@@ -1,0 +1,2 @@
+run_name,run_id,status,learning_rate,discount_factor,epsilon_decay,eval_q_learning_success_rate,eval_q_learning_average_reward,eval_q_learning_average_steps,eval_random_success_rate,eval_random_average_reward,eval_random_average_steps
+incongruous-doe-920,fd0266cdf9e24e0f899671b282a114bf,FINISHED,0.1,0.99,0.995,1.0,7.34,13.66,0.0,-783.92,200.0

@@ -158,7 +158,7 @@ def evaluate_random_policy(
     episodes: int = 100,
     max_steps: int | None = 200,
     seed: int | None = None,
-    ) -> EvaluationResult:
+) -> EvaluationResult:
     """Evaluate a random policy as a baseline."""
 
     rewards = []
@@ -166,12 +166,14 @@ def evaluate_random_policy(
     successes = []
 
     for episode in range(episodes):
-
         episode_seed = (
             None if seed is None else seed + episode
         )
 
         state, _ = env.reset(seed=episode_seed)
+
+        if episode_seed is not None:
+            env.action_space.seed(episode_seed)
 
         total_reward = 0.0
         total_steps = 0
@@ -180,7 +182,6 @@ def evaluate_random_policy(
         truncated = False
 
         while not (terminated or truncated):
-
             if (
                 max_steps is not None
                 and total_steps >= max_steps
@@ -198,13 +199,11 @@ def evaluate_random_policy(
             ) = env.step(action)
 
             state = next_state
-
             total_reward += reward
             total_steps += 1
 
         rewards.append(total_reward)
         steps.append(total_steps)
-
         successes.append(terminated)
 
     return EvaluationResult(
@@ -212,6 +211,7 @@ def evaluate_random_policy(
         steps=steps,
         successes=successes,
     )
+
 
 def validate_q_table(
     q_table: np.ndarray,

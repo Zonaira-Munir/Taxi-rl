@@ -229,3 +229,11 @@ artifacts/experiments/*
 
 # MLflow
 mlruns/
+
+.streamlit/secrets.toml
+
+artifacts/models/*.npy
+
+mlflow.db
+
+mlartifacts/

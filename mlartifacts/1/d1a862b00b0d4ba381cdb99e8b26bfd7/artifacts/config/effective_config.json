@@ -1,0 +1,33 @@
+{
+  "environment": {
+    "name": "Taxi-v4",
+    "max_steps": 200
+  },
+  "training": {
+    "episodes": 10000,
+    "log_interval": 100,
+    "rolling_window": 100
+  },
+  "agent": {
+    "learning_rate": 0.1,
+    "discount_factor": 0.99
+  },
+  "exploration": {
+    "epsilon_start": 1.0,
+    "epsilon_min": 0.01,
+    "epsilon_decay": 0.995
+  },
+  "reproducibility": {
+    "seed": 46
+  },
+  "mlflow": {
+    "enabled": true,
+    "experiment_name": "Taxi-Route-Optimization"
+  },
+  "evaluation": {
+    "episodes": 1000,
+    "seed": 10000,
+    "independent_episodes": 1000,
+    "independent_seed": 20000
+  }
+}

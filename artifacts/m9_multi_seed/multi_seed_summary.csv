@@ -1,0 +1,14 @@
+,mean,std
+training_success_rate,0.9783,0.0008185352771872464
+q_learning_success_rate,1.0,0.0
+q_learning_average_reward,7.911,0.0
+q_learning_average_steps,13.089000000000002,1.9860273225978185e-15
+random_success_rate,0.048,0.0
+random_average_reward,-768.138,0.0
+random_average_steps,196.323,0.0
+independent_q_learning_success_rate,1.0,0.0
+independent_q_learning_average_reward,7.742,0.0
+independent_q_learning_average_steps,13.258,0.0
+independent_random_success_rate,0.05,0.0
+independent_random_average_reward,-770.462,0.0
+independent_random_average_steps,196.268,0.0

@@ -1,0 +1,2 @@
+number_of_models,number_of_pairs,number_of_states,mean_pairwise_disagreement,minimum_pairwise_disagreement,maximum_pairwise_disagreement
+5,10,500,0.1406,0.122,0.164

@@ -7,13 +7,11 @@ EXPECTED_STATE_COUNT = 500
 EXPECTED_ACTION_COUNT = 6
 
 
-def create_environment(
-    env_name: str = "Taxi-v4",
-    seed: int | None = None,
-) -> gym.Env:
-    """Create and optionally seed the Taxi environment."""
-
-    env = gym.make(env_name)
+def create_environment(seed=None):
+    env = gym.make(
+        "Taxi-v4",
+        render_mode="rgb_array",
+    )
 
     if seed is not None:
         env.reset(seed=seed)

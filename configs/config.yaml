@@ -23,3 +23,7 @@ artifacts:
   model_dir: artifacts/models
   metrics_dir: artifacts/metrics
   plots_dir: artifacts/plots
+
+mlflow:
+  enabled: true
+  experiment_name: Taxi-Route-Optimization

@@ -1,0 +1,11 @@
+{
+    "environment": "Taxi-v4",
+    "state_count": 500,
+    "action_count": 6,
+    "dtype": "float64",
+    "shape": [
+        500,
+        6
+    ],
+    "seed": 45
+}
